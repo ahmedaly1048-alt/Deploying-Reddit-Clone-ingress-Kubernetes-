@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: reddit-clone
-        image: rohanrustagi18/redditclone
+        image: ahmedali009/ahmed:re1
         ports:
         - containerPort: 3000
